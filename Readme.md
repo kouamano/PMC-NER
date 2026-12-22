@@ -292,7 +292,8 @@ Wolframを用いて10万件で2時間程度。1000件でも10分程度。ほと�
 
 #### コンパウンドと付与されたラベルの確認（カタログ化）
 
-
 参考: https://github.com/kouamano/REPO-NER
 
 - compound-federation-ack.nb
+  調整:
+  - カンマ、スペース等で切られたものを接合する
