@@ -294,6 +294,7 @@ Wolframを用いて10万件で2時間程度。1000件でも10分程度。ほと�
 
 参考: https://github.com/kouamano/REPO-NER
 
+以下のnbで方法考案中。
 - compound-federation-ack.nb
   
   調整:
