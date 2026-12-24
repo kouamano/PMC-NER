@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       154,          7]
-NotebookDataLength[     24107,        592]
-NotebookOptionsPosition[     18990,        495]
-NotebookOutlinePosition[     19398,        512]
-CellTagsIndexPosition[     19355,        509]
+NotebookDataLength[     24138,        594]
+NotebookOptionsPosition[     19020,        497]
+NotebookOutlinePosition[     19429,        514]
+CellTagsIndexPosition[     19386,        511]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -479,11 +479,13 @@ Cell[BoxData["73"], "Output",
 Cell[CellGroupData[{
 
 Cell[BoxData[
- RowBox[{"Export", "[", 
-  RowBox[{
-   RowBox[{"outdir", "<>", "outfile"}], ",", "docNEsumm"}], "]"}]], "Input",
+ RowBox[{"(*", 
+  RowBox[{"Export", "[", 
+   RowBox[{
+    RowBox[{"outdir", "<>", "outfile"}], ",", "docNEsumm"}], "]"}], 
+  "*)"}]], "Input",
  CellChangeTimes->{{4.007078881103043*^9, 4.007078903113921*^9}},
- CellLabel->"In[19]:=",ExpressionUUID->"59d93cdd-cba1-465c-95e9-eccf1fbd9d76"],
+ CellLabel->"In[19]:=",ExpressionUUID->"b0c01d7f-b3d3-4ead-8f91-4109cc99affe"],
 
 Cell[BoxData["\<\"/Volumes/Public/BANK/PMC/2026/ner/element/ack/PMC000xxxxxx.\
 summ.json\"\>"], "Output",
@@ -494,7 +496,7 @@ summ.json\"\>"], "Output",
 }, Open  ]]
 },
 WindowSize->{808, 911},
-WindowMargins->{{537, Automatic}, {Automatic, 70}},
+WindowMargins->{{632, Automatic}, {207, Automatic}},
 FrontEndVersion->"15.0 for Mac OS X ARM (64-bit) \
 (2026\:5e745\:670819\:65e5)",
 StyleDefinitions->"Default.nb",
@@ -589,12 +591,14 @@ Cell[17472, 456, 567, 12, 42, "Input",ExpressionUUID->"73246fbb-fe96-44d3-8d01-b
 Cell[18042, 470, 371, 5, 33, "Output",ExpressionUUID->"28885012-7fb0-44e3-aada-16ba6b667549"]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[18450, 480, 271, 5, 42, "Input",ExpressionUUID->"59d93cdd-cba1-465c-95e9-eccf1fbd9d76"],
-Cell[18724, 487, 226, 3, 33, "Output",ExpressionUUID->"e21b00fd-0dd9-4148-9b30-620c845cae48"]
+Cell[18450, 480, 301, 7, 29, "Input",ExpressionUUID->"b0c01d7f-b3d3-4ead-8f91-4109cc99affe"],
+Cell[18754, 489, 226, 3, 33, "Output",ExpressionUUID->"e21b00fd-0dd9-4148-9b30-620c845cae48"]
 }, Open  ]]
 }, Open  ]]
 }, Open  ]]
 }
 ]
 *)
+
+(* End of internal cache information *)
 
