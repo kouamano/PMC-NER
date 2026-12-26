@@ -294,11 +294,24 @@ Wolframを用いて10万件で2時間程度。1000件でも10分程度。ほと�
 
 参考: https://github.com/kouamano/REPO-NER
 
-以下のnbで方法考案中。
-- compound-federation-ack.nb
+事前集計: compound-federation-{ack|matmeth}-\<num\>.nb
+
+結果: ner/element/{ack|material_method_other}/*json
+
+統合集計: 以下のnbで方法考案中。
+- compound-federation-all-all.nb
   
   調整:
   - カンマ、スペース等で切られたものを接合すると、"..., ..., and ..."も接合されるのでどうするか。
 
   抽出:
   - ラベルが"O" (Other) 以外のものを抽出する。
+ 
+  集計:
+  - 有効ドキュメント数
+  - NE数
+  - 同一NEに対するラベルの確認
+  - ラベル数
+  
+  設定:
+  - 対象ラベルを決める
